@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or framework, please cite the paper below."
+title: "Hessian-Aware Quantization Framework for Efficient Ultra-Low-Power ECG Classification on Edge Devices"
+type: software
+authors:
+  - family-names: "Bondaladinne"
+    given-names: "Spandhan Raj"
+    email: "spandanraj777@gmail.com"
+    affiliation: "Department of ECE, Mahatma Gandhi Institute of Technology (MGIT), Hyderabad, India"
+  - family-names: "Segu"
+    given-names: "Praveena"
+    email: "spraveena_ece@mgit.ac.in"
+    affiliation: "Department of ECE, Mahatma Gandhi Institute of Technology (MGIT), Hyderabad, India"
+  - family-names: "D"
+    given-names: "Subhashini"
+    email: "dsubhashini_ece@mgit.ac.in"
+    affiliation: "Department of ECE, Mahatma Gandhi Institute of Technology (MGIT), Hyderabad, India"
+keywords:
+  - "Hardware-Aware Quantization"
+  - "HAWQ"
+  - "ECG Classification"
+  - "Edge AI"
+  - "TinyML"
+  - "Mixed-Precision Neural Networks"
+  - "ESP32-C3"
+  - "Arrhythmia Detection"
+license: MIT
